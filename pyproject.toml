@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+name = "bulk-csv2sqlite"
+version = "0.1.0"
+description = "Import data in bulk from a collection of CSV files into a sqlite database"
+authors = ["Michael Cohen"]
+license = "MIT"
+readme = "README.md"
